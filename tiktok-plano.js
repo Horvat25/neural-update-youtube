@@ -68,7 +68,7 @@ function pronto(it, tipo, dueAt) {
     texto = V.legenda(it).trim();
     console.log(`· ${it.slug} — Flow sem imagens soltas; usando master vertical aprovado`);
   }
-  return { slug: it.slug, tipo, dueAt, url: hospeda(mp4), titulo: primeiraLinha(texto).slice(0, 90), texto };
+  return { slug: it.slug, tipo, dueAt, url: hospeda(mp4), titulo: Array.from(primeiraLinha(texto)).slice(0, 90).join(""), texto };
 }
 
 (async () => {
