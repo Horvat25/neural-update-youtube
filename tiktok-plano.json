@@ -1,127 +1,503 @@
 {
- "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
- "geradoEm": "2026-12-02T03:55:32.221Z",
- "ate": "2026-12-06",
- "itens": [
-  {
-   "slug": "nw-estrela-sobreviveu-a-propria-explosao",
-   "tipo": "news",
-   "dueAt": "2026-12-02T15:17:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/911ae51a-e101-46f0-bcbe-87928ef40134.mp4",
-   "titulo": "Uma estrela EXPLODIU e sobreviveu à própria explosão (numa galáxia do céu do sul) 💥",
-   "texto": "Uma estrela EXPLODIU e sobreviveu à própria explosão (numa galáxia do céu do sul) 💥\n\nFonte: Zimmerman et al., Nature Astronomy\n\nA supernova SN 2024vjm, na galáxia NGC 6744 (constelação do Pavão, no céu do sul), a mais de 30 milhões de anos-luz, foi uma das mais fracas já vistas.\n\n#supernova #estrelas #astronomia #ciencia #neuralupdate"
-  },
-  {
-   "slug": "pl116-philae-a-sonda-que-quicou-num-cometa",
-   "tipo": "aula",
-   "dueAt": "2026-12-02T20:07:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/42cd0ee6-a443-4408-8cd9-aad43cce84d2.mp4",
-   "titulo": "Uma sonda pousou num cometa e QUICOU duas vezes (e só foi achada 2 anos depois) ☄️",
-   "texto": "Uma sonda pousou num cometa e QUICOU duas vezes (e só foi achada 2 anos depois) ☄️\n\nFonte: ESA\n\nEm 12/11/2014, o módulo Philae, da missão Rosetta da ESA, desceu no cometa 67P/Churyumov-Gerasimenko.\n\n#cometa #esa #aula #astronomia #ciencia #neuralupdate"
-  },
-  {
-   "slug": "viral-ponto-fraco-do-escudo-da-terra-fica-no-brasil",
-   "tipo": "viral",
-   "dueAt": "2026-12-02T23:23:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/57e68b49-9615-4883-b583-08aabd627f0a.mp4",
-   "titulo": "O escudo magnético da Terra é MAIS FRACO bem em cima do Brasil (e satélite dá pane aqui)",
-   "texto": "O escudo magnético da Terra é MAIS FRACO bem em cima do Brasil (e satélite dá pane aqui) 🧲\n\nFonte: ESA\n\nA Anomalia do Atlântico Sul é a região onde o campo magnético da Terra é mais fraco, entre a América do Sul e a África, com o centro sobre o Brasil e o Atlântico.\n\n#ciencia #brasil #espaco #astronomia #neuralupdate"
-  },
-  {
-   "slug": "nw-buraco-de-ozonio-maior-que-tres-brasis",
-   "tipo": "news",
-   "dueAt": "2026-12-03T15:17:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/fe6bd69b-043c-40e2-b89a-8488feed199f.mp4",
-   "titulo": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍",
-   "texto": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍\n\nFonte: ESA\n\nSegundo a ESA (26/11/2026), o buraco na camada de ozônio sobre a Antártida em 2026 foi um dos maiores em 48 anos: em 20/09 chegou a 27,3 milhões de km², cerca de 31% acima da média dos últimos 20 anos e mais de 3 vezes a área do Brasil (8,5 milhões de km²).\n\n#ozonio #ciencia #meioambiente #astronomia #neuralupdate"
-  },
-  {
-   "slug": "pl117-huygens-o-pouso-mais-distante-da-terra",
-   "tipo": "aula",
-   "dueAt": "2026-12-03T20:07:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/064c1c2f-2c82-47c1-8560-b6964b8174d5.mp4",
-   "titulo": "Esse é o CHÃO de uma lua de Saturno (o pouso mais distante já feito) 🪐",
-   "texto": "Esse é o CHÃO de uma lua de Saturno (o pouso mais distante já feito) 🪐\n\nFonte: ESA/NASA\n\nEm 14/01/2005, a sonda europeia Huygens, levada pela Cassini, desceu de paraquedas na atmosfera de Titã, a maior lua de Saturno, por cerca de 2 horas e 27 minutos.\n\n#saturno #esa #aula #astronomia #ciencia #neuralupdate"
-  },
-  {
-   "slug": "viral-sabado-de-madrugada-lua-fininha-do-lado-de-venus",
-   "tipo": "viral",
-   "dueAt": "2026-12-03T23:23:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2eede8c7-c7cd-45b5-b128-9ac1cd23e492.mp4",
-   "titulo": "Sábado de MADRUGADA a Lua fininha fica do lado de VÊNUS (olha pro leste) 🌙✨",
-   "texto": "Sábado de MADRUGADA a Lua fininha fica do lado de VÊNUS (olha pro leste) 🌙✨\n\nFonte: Posições calculadas\n\nNa madrugada de sábado, 05/12/2026, a Lua minguante bem fina (13% iluminada) fica a uns 6° de Vênus, o astro mais brilhante do céu depois da Lua.\n\n#venus #lua #astronomia #ciencia #neuralupdate"
-  },
-  {
-   "slug": "nw-parker-passou-raspando-no-sol-pela-30a-vez",
-   "tipo": "news",
-   "dueAt": "2026-12-04T15:17:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2258bca2-9ea6-40af-b7b6-cdca357f2c19.mp4",
-   "titulo": "Uma nave da NASA passou RASPANDO no Sol pela 30ª vez (a 692 mil km/h) ☀️",
-   "texto": "Uma nave da NASA passou RASPANDO no Sol pela 30ª vez (a 692 mil km/h) ☀️\n\nFonte: EarthSky\n\nA sonda Parker Solar Probe, da NASA, fez a 30ª passagem mais perto do Sol por volta das 22h de 01/12/2026 (horário de Brasília), mergulhando na coroa solar a cerca de 6,1 milhões de km da superfície e a uns 692 mil km/h (430 mil mph), a maior velocidade já alcançada por um objeto feito pelo ser humano.\n\n#sol #nasa #astronomia #ciencia #neuralupdate"
-  },
-  {
-   "slug": "pl118-galileo-a-sonda-que-mergulhou-em-jupiter",
-   "tipo": "aula",
-   "dueAt": "2026-12-04T20:07:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/44b7f2a0-9131-4b2d-98bb-1bedc492f986.mp4",
-   "titulo": "🔭 A sonda que MERGULHOU em Júpiter (e sumiu sem tocar em nada) 🪐",
-   "texto": "🔭 A sonda que MERGULHOU em Júpiter (e sumiu sem tocar em nada) 🪐\n\nEm 07/12/1995, a sonda de entrada da missão Galileo, da NASA, mergulhou na atmosfera de Júpiter a uns 170 mil km/h (47 km/s). O escudo de calor enfrentou temperaturas de até cerca de 15.\n\n#jupiter #nasa #aula #ciencia #espaco"
-  },
-  {
-   "slug": "viral-a-estrela-mais-perto-mostra-2022",
-   "tipo": "viral",
-   "dueAt": "2026-12-04T23:23:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/25dfcdc0-7db2-47bc-a900-349d87986eb6.mp4",
-   "titulo": "A estrela mais PERTO do céu do Brasil está mostrando 2022 (não é ao vivo) ✨",
-   "texto": "A estrela mais PERTO do céu do Brasil está mostrando 2022 (não é ao vivo) ✨\n\nFonte: NASA\n\nAlfa Centauri é a estrela mais próxima do Sol que dá pra ver a olho nu, a cerca de 4,37 anos-luz.\n\n#estrelas #astronomia #universo #ciencia #neuralupdate"
-  },
-  {
-   "slug": "nw-mira-a-estrela-maravilhosa-soltou-um-laco-gigante",
-   "tipo": "news",
-   "dueAt": "2026-12-05T15:17:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/7af391c7-8452-453c-b7c8-e18c24750c77.mp4",
-   "titulo": "Uma estrela soltou um laço de gás GIGANTE (chega até onde fica Saturno) 💫",
-   "texto": "Uma estrela soltou um laço de gás GIGANTE (chega até onde fica Saturno) 💫\n\nFonte: Sci.News\n\nMira, a estrela \"maravilhosa\" da constelação da Baleia, a cerca de 330 anos-luz, soltou uma erupção recorde: um laço de gás que se estende até a distância de Saturno ao Sol, e a estrela mudou muito em menos de dez anos (estudo publicado na Astronomy & Astrophysics, noticiado em 24/11/2026).\n\n#estrelas #astronomia #universo #ciencia #neuralupdate"
-  },
-  {
-   "slug": "pl119-opportunity-o-robo-que-era-pra-durar-90-dias",
-   "tipo": "aula",
-   "dueAt": "2026-12-05T20:07:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/b3fe2f58-ea3c-4e5f-ac9d-60cfede4302d.mp4",
-   "titulo": "🔭 O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖",
-   "texto": "🔭 O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖\n\nO robô Opportunity, da NASA, pousou em Marte em 25/01/2004 (horário universal) projetado para durar 90 sols, os dias marcianos, cerca de três meses. Rajadas de vento limparam a poeira dos painéis solares várias vezes e ele seguiu trabalhando por mais de 14 anos, rodando 45,16 km, recorde que só foi superado pelo Perseverance em outubro de 2026.\n\n#marte #nasa #aula #ciencia #espaco"
-  },
-  {
-   "slug": "viral-o-sol-nasce-mais-de-1-hora-antes-em-recife",
-   "tipo": "viral",
-   "dueAt": "2026-12-05T23:23:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/0d02d711-4a3d-4374-a3ed-315d2175c3b9.mp4",
-   "titulo": "O Sol nasce mais de 1 HORA antes em Recife do que em Macapá (mesmo relógio) ☀️🇧🇷",
-   "texto": "O Sol nasce mais de 1 HORA antes em Recife do que em Macapá (mesmo relógio) ☀️🇧🇷\n\nFonte: nascer e pôr do Sol calculados com astronomy-engine para 05/\n\nHorários calculados (astronomy-engine) para sábado, 05/12/2026, no horário de Brasília: o Sol nasce às 4h53 em Recife e às 6h11 em Macapá, 1h18 depois, porque as duas cidades usam o mesmo fuso mas Recife fica bem mais a leste.\n\n#sol #brasil #curiosidades #astronomia #ciencia #neuralupdate"
-  },
-  {
-   "slug": "nw-geminideas-a-chuva-de-meteoros-mais-forte-do-ano-comecou",
-   "tipo": "news",
-   "dueAt": "2026-12-06T15:17:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a9dbb645-6e79-49ef-a5f5-e5e50bd1226e.mp4",
-   "titulo": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️",
-   "texto": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️\n\nFonte: NASA\n\nAs Geminídeas, uma das chuvas de meteoros mais fortes do ano, já estão ativas.\n\n#chuvademeteoros #astronomia #ceu #ciencia #neuralupdate"
-  },
-  {
-   "slug": "pl120-apollo-17-a-ultima-vez-que-alguem-pisou-na-lua",
-   "tipo": "aula",
-   "dueAt": "2026-12-06T20:07:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/4438735a-d326-4011-a16a-d6735da2c513.mp4",
-   "titulo": "🔭 A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕",
-   "texto": "🔭 A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕\n\nA Apollo 17 decolou em 07/12/1972 às 0h33 da Flórida (2h33 de Brasília), a primeira decolagem noturna de um voo tripulado americano. No caminho, a tripulação fotografou a Terra inteira iluminada, a imagem conhecida como \"Bola de Gude Azul\".\n\n#lua #nasa #aula #ciencia #espaco"
-  },
-  {
-   "slug": "viral-quantas-estrelas-da-pra-ver-da-sua-janela",
-   "tipo": "viral",
-   "dueAt": "2026-12-06T23:23:00.000Z",
-   "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/45bfb0c7-72d3-434a-8bc3-9c21e70b9d00.mp4",
-   "titulo": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨",
-   "texto": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨\n\nFonte: EarthSky\n\nNum céu bem escuro e sem Lua, uma pessoa consegue ver por volta de 2.\n\n#estrelas #ceu #astronomia #ciencia #neuralupdate"
-  }
- ]
+  "_leiame": "Plano do TikTok (gerado por tiktok-plano.js no PC). O tiktok-fila-nuvem.js mantém no Buffer os 10 próximos. Não editar à mão.",
+  "geradoEm": "2026-12-02T03:55:32.221Z",
+  "ate": "2026-12-06",
+  "itens": [
+    {
+      "slug": "pl98-pan-a-lua-pastel",
+      "tipo": "aula",
+      "dueAt": "2026-11-13T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/dfce4aab-aa58-468f-867b-b7248a148f5d.mp4",
+      "titulo": "Essa lua parece um PASTEL (e a borda é feita de anel) 🥟",
+      "texto": "Essa lua parece um PASTEL (e a borda é feita de anel) 🥟\n\nFonte: NASA Science\n\nParece montagem, mas é foto de verdade, da sonda Cassini: uma lua com formato de pastel.\n\n#astronomia #ciencia #aula #neuralupdate"
+    },
+    {
+      "slug": "viral-amanha-a-estrela-mais-brilhante-nao-e-estrela",
+      "tipo": "viral",
+      "dueAt": "2026-11-13T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d27d100b-e96d-4bda-9ee0-687ea8fdbd3f.mp4",
+      "titulo": "AMANHÃ cedo a 'estrela' mais brilhante do céu NÃO é estrela (e tem fase de Lua) ✨",
+      "texto": "AMANHÃ cedo a 'estrela' mais brilhante do céu NÃO é estrela (e tem fase de Lua) ✨\n\nFonte: Posições e brilho calculados\n\nAmanhã cedo, a estrela mais brilhante do céu não é estrela.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-marte-pode-ter-vulcao-vivo",
+      "tipo": "news",
+      "dueAt": "2026-11-14T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/930d4f59-5dc8-487f-8dbd-aa5e2f0c0d72.mp4",
+      "titulo": "Marte pode NÃO estar morto: saiu gás de vulcão de uma rachadura 🌋",
+      "texto": "Marte pode NÃO estar morto: saiu gás de vulcão de uma rachadura 🌋\n\nFonte: Science Advances\n\nMarte pode não estar tão morto quanto a gente pensava.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl99-jano-e-epimeteu-trocam-de-lugar",
+      "tipo": "aula",
+      "dueAt": "2026-11-14T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a13c8f94-6cdf-4d1e-952d-31c7c2f72836.mp4",
+      "titulo": "Duas luas de Saturno TROCAM de lugar a cada 4 anos (e nunca batem) 🔄",
+      "texto": "Duas luas de Saturno TROCAM de lugar a cada 4 anos (e nunca batem) 🔄\n\nFonte: NASA Science\n\nImagina dois carros na mesma pista, quase encostando.\n\n#astronomia #ciencia #aula #neuralupdate"
+    },
+    {
+      "slug": "viral-amanha-a-lua-aparece-de-dia",
+      "tipo": "viral",
+      "dueAt": "2026-11-14T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/43e5d441-bedd-4eec-ab64-037369608754.mp4",
+      "titulo": "AMANHÃ à tarde a Lua aparece de DIA (e a China fica sem Sol e sem Lua) 🌓",
+      "texto": "AMANHÃ à tarde a Lua aparece de DIA (e a China fica sem Sol e sem Lua) 🌓\n\nFonte: Posições calculadas\n\nNa escola ensinaram que, quando é dia no Brasil, a Lua tá lá na China.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-agua-da-terra-pode-ter-nascido-do-fogo",
+      "tipo": "news",
+      "dueAt": "2026-11-15T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c47fd29f-305f-4c62-8455-b682b1058697.mp4",
+      "titulo": "A água da Terra pode ter nascido do FOGO (e não dos cometas) 🔥💧",
+      "texto": "A água da Terra pode ter nascido do FOGO (e não dos cometas) 🔥💧\n\nFonte: Nature Geoscience\n\nA água do mar pode ter nascido do fogo, e não de cometa.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl100-dactilo-o-asteroide-que-tem-lua",
+      "tipo": "aula",
+      "dueAt": "2026-11-15T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/9b1bab78-373a-4269-ab21-130cd21b79c6.mp4",
+      "titulo": "Esse asteroide tem uma LUA (e ela tem só 1 km) 🌑",
+      "texto": "Esse asteroide tem uma LUA (e ela tem só 1 km) 🌑\n\nFonte: NASA Science\n\nAté mil novecentos e noventa e três, ninguém sabia se asteroide tinha lua.\n\n#astronomia #ciencia #aula #neuralupdate"
+    },
+    {
+      "slug": "viral-amanha-marte-encosta-em-jupiter",
+      "tipo": "viral",
+      "dueAt": "2026-11-15T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c5a3c359-88d8-4fe4-aa80-7b94a501d48c.mp4",
+      "titulo": "AMANHÃ de madrugada Marte ENCOSTA em Júpiter (assim de novo, só em 2033) 🔴🪐",
+      "texto": "AMANHÃ de madrugada Marte ENCOSTA em Júpiter (assim de novo, só em 2033) 🔴🪐\n\nFonte: Posições e distâncias calculadas\n\nMarte encosta em Júpiter no céu na madrugada de segunda, 16/11/2026.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-telescopio-acha-vizinhos-escondidos-da-via-lactea",
+      "tipo": "news",
+      "dueAt": "2026-11-16T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/af13d8a7-318d-41d9-86bf-dc1db9a3c7cd.mp4",
+      "titulo": "Um telescópio novo achou 2 VIZINHOS escondidos da Via Láctea 🌌",
+      "texto": "Um telescópio novo achou 2 VIZINHOS escondidos da Via Láctea 🌌\n\nFonte: University of Washington\n\nUm telescópio novo no Chile, com brasileiros no time, achou dois vizinhos escondidos da Via Láctea.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl101-o-hexagono-de-saturno",
+      "tipo": "aula",
+      "dueAt": "2026-11-16T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/703c5e07-22ad-44e3-90d1-812d59529628.mp4",
+      "titulo": "Saturno tem um HEXÁGONO no polo (e cada lado é maior que a Terra) ⬡",
+      "texto": "Saturno tem um HEXÁGONO no polo (e cada lado é maior que a Terra) ⬡\n\nFonte: NASA Science\n\nNo polo norte de Saturno tem uma tempestade de seis lados, igual favo de mel.\n\n#astronomia #ciencia #aula #neuralupdate"
+    },
+    {
+      "slug": "viral-hoje-de-madrugada-chuva-de-meteoros-leonidas",
+      "tipo": "viral",
+      "dueAt": "2026-11-16T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2362103e-6176-4a5e-bc84-279ae9da7e6f.mp4",
+      "titulo": "HOJE de madrugada tem CHUVA DE METEOROS (saindo do lado de Júpiter) ☄️",
+      "texto": "HOJE de madrugada tem CHUVA DE METEOROS (saindo do lado de Júpiter) ☄️\n\nFonte: Posições calculadas para São Paulo\n\nEsta madrugada tem chuva de meteoros: as Leônidas.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-cometas-podem-ter-destruido-os-ingredientes-da-vida",
+      "tipo": "news",
+      "dueAt": "2026-11-17T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/7e81b63e-2895-4a68-af38-ce72ed762b57.mp4",
+      "titulo": "Os cometas podem ter DESTRUÍDO os ingredientes da vida (e não trazido) ☄️",
+      "texto": "Os cometas podem ter DESTRUÍDO os ingredientes da vida (e não trazido) ☄️\n\nFonte: Universidade de Cambridge, Scientific Reports\n\nAprendemos que os cometas trouxeram os ingredientes da vida.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl102-quaoar-o-anel-que-nao-podia-existir",
+      "tipo": "aula",
+      "dueAt": "2026-11-17T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/00fc2c6b-7737-4af0-b530-776b3a20ad45.mp4",
+      "titulo": "Esse anel NÃO podia existir (e quem achou foi um brasileiro) 💍",
+      "texto": "Esse anel NÃO podia existir (e quem achou foi um brasileiro) 💍\n\nFonte: Morgado et al., Nature\n\nEsse anel não devia existir, e quem achou foi um astrônomo brasileiro.\n\n#astronomia #ciencia #aula #neuralupdate"
+    },
+    {
+      "slug": "viral-a-lua-nao-fica-maior-no-horizonte",
+      "tipo": "viral",
+      "dueAt": "2026-11-17T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/df23771e-bf9e-4791-80f4-c0dd103b3d58.mp4",
+      "titulo": "A Lua NÃO fica maior no horizonte (quem aumenta é o seu cérebro) 🌕",
+      "texto": "A Lua NÃO fica maior no horizonte (quem aumenta é o seu cérebro) 🌕\n\nA Lua nascendo parece enorme, mas ela não aumentou nada.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-hoje-a-voyager-1-chega-a-um-dia-luz",
+      "tipo": "news",
+      "dueAt": "2026-11-18T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/21959275-94fb-42f0-bd0b-10abacabea06.mp4",
+      "titulo": "HOJE a Voyager 1 chegou a um DIA-LUZ da Terra (1ª vez na história) 🛰️",
+      "texto": "HOJE a Voyager 1 chegou a um DIA-LUZ da Terra (1ª vez na história) 🛰️\n\nFonte: NASA/JPL\n\nHoje de manhã, às sete e dezesseis, a Voyager 1 chegou a um dia-luz da Terra.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl103-o-cometa-com-forma-de-patinho",
+      "tipo": "aula",
+      "dueAt": "2026-11-18T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/7e349aeb-6190-4d0e-9340-bc3dc8feab81.mp4",
+      "titulo": "Esse cometa tem formato de PATINHO de borracha (e cheira mal) 🦆",
+      "texto": "Esse cometa tem formato de PATINHO de borracha (e cheira mal) 🦆\n\nFonte: ESA\n\nEsse cometa tem formato de patinho de borracha, com cabeça e corpo.\n\n#astronomia #ciencia #aula #neuralupdate"
+    },
+    {
+      "slug": "viral-as-tres-marias-voltaram-e-orion-esta-de-ponta-cabeca",
+      "tipo": "viral",
+      "dueAt": "2026-11-18T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/aaef75db-a733-425e-9b2e-b0234056f50e.mp4",
+      "titulo": "No Brasil, o ÓRION aparece de PONTA-CABEÇA (as Três Marias explicam) ✨",
+      "texto": "No Brasil, o ÓRION aparece de PONTA-CABEÇA (as Três Marias explicam) ✨\n\nSabe as Três Marias? Aqui no Brasil, a constelação delas aparece de ponta-cabeça.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-sonda-chega-a-mercurio-neste-sabado",
+      "tipo": "news",
+      "dueAt": "2026-11-19T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/8c55700f-d134-406c-bcd1-10f5ad6d4bc2.mp4",
+      "titulo": "Depois de 8 anos de viagem, uma sonda chega a MERCÚRIO neste sábado ☿️",
+      "texto": "Depois de 8 anos de viagem, uma sonda chega a MERCÚRIO neste sábado ☿️\n\nFonte: ESA\n\nNeste sábado, depois de oito anos, uma sonda entra na órbita de Mercúrio.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl104-deimos-a-lua-de-onde-voce-pula-pro-espaco",
+      "tipo": "aula",
+      "dueAt": "2026-11-19T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/de7db300-31ec-438c-b124-338d7e4061f6.mp4",
+      "titulo": "Nessa lua dá pra ir pro espaço CORRENDO (é só pular) 🏃",
+      "texto": "Nessa lua dá pra ir pro espaço CORRENDO (é só pular) 🏃\n\nFonte: NASA Science\n\nExiste uma lua tão pequena que, se você correr e pular, sai pro espaço.\n\n#astronomia #ciencia #aula #neuralupdate"
+    },
+    {
+      "slug": "viral-amanha-a-lua-aponta-pra-saturno",
+      "tipo": "viral",
+      "dueAt": "2026-11-19T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/afbdf2ed-431f-4b76-aed6-0c910d990ca0.mp4",
+      "titulo": "AMANHÃ à noite a Lua aponta pra SATURNO (e dá pra achar ele sem telescópio) 🪐",
+      "texto": "AMANHÃ à noite a Lua aponta pra SATURNO (e dá pra achar ele sem telescópio) 🪐\n\nFonte: Posições calculadas para São Paulo\n\nAmanhã à noite, a Lua vai apontar direto pra Saturno.\n\n#astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-uma-estrela-explodiu-e-o-brasil-ve-melhor",
+      "tipo": "news",
+      "dueAt": "2026-11-20T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2067ade9-8dcf-4555-add6-95b58583b865.mp4",
+      "titulo": "Uma estrela EXPLODIU e o Brasil tem lugar na primeira fila (a Europa nem vê) 💥",
+      "texto": "Uma estrela EXPLODIU e o Brasil tem lugar na primeira fila (a Europa nem vê) 💥\n\nFonte: NSF NOIRLab\n\nUma estrela explodiu na galáxia NGC 1433, a uns 50 milhões de anos-luz, e foi pega bem no começo.\n\n#supernova #astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl107-dimorfo-o-asteroide-que-a-gente-empurrou",
+      "tipo": "aula",
+      "dueAt": "2026-11-20T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2dd5ce3e-25cd-4570-9100-e14a06a10ba9.mp4",
+      "titulo": "A gente JÁ empurrou um asteroide (e a órbita dele mudou) ☄️",
+      "texto": "A gente JÁ empurrou um asteroide (e a órbita dele mudou) ☄️\n\nFonte: NASA / Johns Hopkins APL, missão DART\n\nEm 26/09/2022 a NASA bateu a nave DART, de propósito, no asteroide Dimorfo, uma pedra de uns 160 metros que gira em volta de outro asteroide, Didymos.\n\n#asteroide #astronomia #nasa #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-se-o-sol-virasse-buraco-negro",
+      "tipo": "viral",
+      "dueAt": "2026-11-20T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/0924f033-6d5f-463f-af8b-e0bbc70f91b3.mp4",
+      "titulo": "Se o Sol virasse BURACO NEGRO, a Terra NÃO seria sugada (o perigo é outro) 🕳️",
+      "texto": "Se o Sol virasse BURACO NEGRO, a Terra NÃO seria sugada (o perigo é outro) 🕳️\n\nFonte: NASA Science\n\nSe o Sol virasse um buraco negro com a mesma massa, a Terra continuaria na mesma órbita: a gravidade depende da massa e da distância, e as duas seriam iguais.\n\n#buraconegro #astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-uma-estrela-engoliu-a-outra-em-andromeda",
+      "tipo": "news",
+      "dueAt": "2026-11-21T16:40:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/1642e741-0c92-4d00-9dbb-93bb748b17c4.mp4",
+      "titulo": "Uma estrela pode ter ENGOLIDO a outra (e o James Webb chegou 47 dias depois) 💥",
+      "texto": "Uma estrela pode ter ENGOLIDO a outra (e o James Webb chegou 47 dias depois) 💥\n\nFonte: NASA\n\nNa galáxia de Andrômeda, a 2,5 milhões de anos-luz, uma gigante vermelha com umas 7 vezes a massa do Sol pode ter engolido a estrela companheira, que tinha uns 70% da massa do Sol.\n\n#astronomia #jameswebb #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl108-ryugu-o-asteroide-piao",
+      "tipo": "aula",
+      "dueAt": "2026-11-21T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2dd959ac-654d-410d-9e52-5ac161b69d68.mp4",
+      "titulo": "Esse asteroide tem formato de PIÃO (e o Japão trouxe um pedaço dele) 🪀",
+      "texto": "Esse asteroide tem formato de PIÃO (e o Japão trouxe um pedaço dele) 🪀\n\nFonte: JAXA, missão Hayabusa2\n\nRyugu é um asteroide de quase 1 km com formato de pião e tão escuro quanto carvão.\n\n#asteroide #astronomia #aula #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-amanha-4-planetas-antes-do-sol",
+      "tipo": "viral",
+      "dueAt": "2026-11-21T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ba767f76-9b3d-4ba0-af34-b50144431e29.mp4",
+      "titulo": "AMANHÃ antes do Sol nascer tem 4 PLANETAS no céu (e um quase ninguém já viu) 🪐",
+      "texto": "AMANHÃ antes do Sol nascer tem 4 PLANETAS no céu (e um quase ninguém já viu) 🪐\n\nFonte: Posições e brilho calculados\n\nDomingo, 22/11/2026, de madrugada: olhe pro leste lá pelas 4h40 (horário de Brasília).\n\n#astronomia #ceu #planetas #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-voyager-1-parou-de-mandar-dados",
+      "tipo": "news",
+      "dueAt": "2026-11-22T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ab877095-e775-49aa-944c-d9ff5891aed5.mp4",
+      "titulo": "A nave mais DISTANTE da Terra parou de mandar dados (mas ainda dá sinal) 📡",
+      "texto": "A nave mais DISTANTE da Terra parou de mandar dados (mas ainda dá sinal) 📡\n\nFonte: NASA, release 26-098\n\nA Voyager 1 chegou a um dia-luz da Terra em 18/11/2026: uns 25,9 bilhões de quilômetros, depois de 49 anos de viagem.\n\n#voyager #nasa #espaco #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl109-bennu-o-asteroide-que-engoliu-o-braco",
+      "tipo": "aula",
+      "dueAt": "2026-11-22T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/3fc5ab90-4830-458f-9a9d-3576187ce3fc.mp4",
+      "titulo": "A NASA encostou num asteroide e o braço AFUNDOU (era uma piscina de bolinhas) ☄️",
+      "texto": "A NASA encostou num asteroide e o braço AFUNDOU (era uma piscina de bolinhas) ☄️\n\nFonte: NASA\n\nEm 20/10/2020, a sonda OSIRIS-REx, da NASA, encostou o braço no asteroide Bennu, de uns 490 metros, pra recolher poeira.\n\n#asteroide #astronomia #nasa #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-tem-mais-arvore-que-estrela",
+      "tipo": "viral",
+      "dueAt": "2026-11-22T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ef2a7f6b-8f1c-440f-ae59-a8d00f30a82d.mp4",
+      "titulo": "Tem mais ÁRVORE na Terra do que ESTRELA na nossa galáxia (e a Amazônia sozinha empata) 🌳✨",
+      "texto": "Tem mais ÁRVORE na Terra do que ESTRELA na nossa galáxia (e a Amazônia sozinha empata) 🌳✨\n\nFonte: Crowther et al., Nature\n\nA Via Láctea tem entre 100 e 400 bilhões de estrelas.\n\n#amazonia #vialactea #curiosidades #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-estrela-morta-pisca-em-radio-a-cada-8-minutos",
+      "tipo": "news",
+      "dueAt": "2026-11-23T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/32469b06-e268-4679-8c7d-7e2bd39d2fad.mp4",
+      "titulo": "Uma estrela MORTA manda um pulso de rádio a cada 8 minutos (e tem uma vizinha igual ao Sol) 📡",
+      "texto": "Uma estrela MORTA manda um pulso de rádio a cada 8 minutos (e tem uma vizinha igual ao Sol) 📡\n\nFonte: Curtin University / ICRAR\n\nAstrônomos da Curtin University (ICRAR, Austrália) ligaram pulsos de rádio que se repetem a cada 8 minutos a uma anã branca (o caroço que sobra de uma estrela) em par com uma estrela parecida com o Sol, a mais de 5.\n\n#astronomia #radiotelescopio #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl110-tetis-a-lua-da-cratera-gigante",
+      "tipo": "aula",
+      "dueAt": "2026-11-23T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/b9fe1ad1-b9ad-4200-920b-9c59c8ed5e14.mp4",
+      "titulo": "Essa lua tem uma cratera do tamanho de quase METADE dela (e não se partiu) 🪐",
+      "texto": "Essa lua tem uma cratera do tamanho de quase METADE dela (e não se partiu) 🪐\n\nFonte: NASA Science\n\nTétis é uma lua de Saturno com 1.\n\n#saturno #astronomia #aula #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-amanha-tem-superlua",
+      "tipo": "viral",
+      "dueAt": "2026-11-23T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/585c2f87-c499-479a-ad88-b7234e053492.mp4",
+      "titulo": "AMANHÃ tem SUPERLUA (e a do Natal vai ser ainda maior) 🌕",
+      "texto": "AMANHÃ tem SUPERLUA (e a do Natal vai ser ainda maior) 🌕\n\nFonte: Cálculo\n\nTerça, 24/11/2026: Lua cheia às 11h54 (Brasília), a 360.\n\n#superlua #luacheia #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-hera-chegou-no-asteroide-que-a-gente-empurrou",
+      "tipo": "news",
+      "dueAt": "2026-11-24T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/8510720d-9a07-47e2-91fd-e53218915759.mp4",
+      "titulo": "Uma nave chegou pra ver o ESTRAGO no asteroide que a gente empurrou (amanhã tem foto ao vivo) ☄️",
+      "texto": "Uma nave chegou pra ver o ESTRAGO no asteroide que a gente empurrou (amanhã tem foto ao vivo) ☄️\n\nFonte: ESA\n\nEm 26/09/2022, a nave DART, da NASA, bateu de propósito no asteroide Dimorfo.\n\n#asteroide #esa #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl111-eros-a-nave-que-pousou-sem-poder",
+      "tipo": "aula",
+      "dueAt": "2026-11-24T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/85e2c59e-67d0-4bed-8674-a2239101b259.mp4",
+      "titulo": "A NASA POUSOU uma nave que não foi feita pra pousar (e ela sobreviveu) ☄️",
+      "texto": "A NASA POUSOU uma nave que não foi feita pra pousar (e ela sobreviveu) ☄️\n\nFonte: NASA\n\nA sonda NEAR Shoemaker entrou na órbita do asteroide Eros (34 km de comprimento) em 14/02/2000, a primeira a orbitar um asteroide.\n\n#asteroide #nasa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-essa-luz-saiu-antes-de-cabral",
+      "tipo": "viral",
+      "dueAt": "2026-11-24T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/3d86c227-7968-4fde-8587-644369394c9f.mp4",
+      "titulo": "Essa estrela que você vê hoje é uma luz de ANTES de Cabral chegar ao Brasil ⭐",
+      "texto": "Essa estrela que você vê hoje é uma luz de ANTES de Cabral chegar ao Brasil ⭐\n\nFonte: Distância de Betelgeuse\n\nBetelgeuse, a estrela avermelhada de Órion (perto das Três Marias), está a uns 550 a 700 anos-luz, segundo as medições mais recentes.\n\n#betelgeuse #orion #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-trio-de-estrelas-que-nao-deveria-existir",
+      "tipo": "news",
+      "dueAt": "2026-11-25T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/16363934-64a8-42c7-94b4-291375401e05.mp4",
+      "titulo": "Acharam um trio de estrelas que NÃO deveria existir (e fica aqui do lado) ⭐",
+      "texto": "Acharam um trio de estrelas que NÃO deveria existir (e fica aqui do lado) ⭐\n\nFonte: Institut Trottier de recherche sur les exoplanètes\n\nWelopōʻai é um sistema de três estrelas a 28 anos-luz do Sol: duas anãs brancas (estrelas que já morreram) e uma anã vermelha.\n\n#estrelas #astronomia #espaco #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl112-hartley-2-o-cometa-que-faz-nevasca",
+      "tipo": "aula",
+      "dueAt": "2026-11-25T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c1d1b306-6f6c-4319-9e47-d740b22c269f.mp4",
+      "titulo": "Esse cometa tem formato de AMENDOIM e faz uma nevasca no espaço ❄️",
+      "texto": "Esse cometa tem formato de AMENDOIM e faz uma nevasca no espaço ❄️\n\nFonte: NASA/JPL\n\nEm 04/11/2010, a sonda EPOXI (a antiga Deep Impact, da NASA) passou a 694 km do cometa 103P/Hartley 2, a 12,3 km/s.\n\n#cometa #nasa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-cade-o-cruzeiro-do-sul",
+      "tipo": "viral",
+      "dueAt": "2026-11-25T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/8b8d48e9-5bf4-4963-98f5-3448c5bea73b.mp4",
+      "titulo": "Procurou o CRUZEIRO DO SUL hoje e NÃO achou? Ele não sumiu (só muda de hora) ✝️",
+      "texto": "Procurou o CRUZEIRO DO SUL hoje e NÃO achou? Ele não sumiu (só muda de hora) ✝️\n\nFonte: Posições calculadas\n\nEm novembro, no começo da noite, o Cruzeiro do Sul fica abaixo do horizonte, no sul, pra quem está em São Paulo e boa parte do Brasil.\n\n#cruzeirodosul #ceu #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-euclid-mapa-de-um-bilhao-de-objetos",
+      "tipo": "news",
+      "dueAt": "2026-11-26T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/7f10add8-b225-4bdd-b7fe-627fb77b9bc3.mp4",
+      "titulo": "Um telescópio soltou um mapa com mais de 1 BILHÃO de objetos (e essa galáxia dá pra ver daqui) 🌌",
+      "texto": "Um telescópio soltou um mapa com mais de 1 BILHÃO de objetos (e essa galáxia dá pra ver daqui) 🌌\n\nFonte: ESA\n\nO telescópio espacial Euclid, da ESA, soltou seu primeiro grande pacote de dados (DR1-Foundation): mais de um bilhão de objetos, num mosaico de quase 500 gigapixels que cobre ~1.\n\n#euclid #galaxias #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl113-lutecia-o-asteroide-com-saturno-na-foto",
+      "tipo": "aula",
+      "dueAt": "2026-11-26T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/dc9f801e-69ad-4df1-a05a-f1bf1c7eb2fe.mp4",
+      "titulo": "Uma nave passou UM minuto ao lado desse asteroide (e Saturno apareceu na foto) 🪐",
+      "texto": "Uma nave passou UM minuto ao lado desse asteroide (e Saturno apareceu na foto) 🪐\n\nFonte: ESA\n\nEm 10/07/2010, a sonda europeia Rosetta passou a 3.\n\n#asteroide #esa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-o-ano-ja-teve-400-dias",
+      "tipo": "viral",
+      "dueAt": "2026-11-26T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2239ca0f-a92b-488c-97f1-b83c82c6507b.mp4",
+      "titulo": "O ano já teve 400 DIAS (e a culpa é da Lua) 🌍🌙",
+      "texto": "O ano já teve 400 DIAS (e a culpa é da Lua) 🌍🌙\n\nFonte: Wells, \"Coral growth and geochronometry\", Nature 197\n\nHá uns 400 milhões de anos, no Devoniano, o ano tinha cerca de 400 dias: não porque o ano era mais longo, mas porque o dia durava umas 22 horas.\n\n#lua #terra #ciencia #astronomia #neuralupdate"
+    },
+    {
+      "slug": "nw-hera-cratera-de-lado-a-lado-no-dimorfo",
+      "tipo": "news",
+      "dueAt": "2026-11-30T16:40:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c109cef7-4675-4163-a661-7ce7e6834cf9.mp4",
+      "titulo": "O asteroide que a gente ACERTOU ficou com uma cratera de lado a lado (e agora gira desgove",
+      "texto": "O asteroide que a gente ACERTOU ficou com uma cratera de lado a lado (e agora gira desgovernado) ☄️\n\nFonte: ESA\n\nEm 25/11/2026, a ESA divulgou as primeiras fotos de perto de Dimorfo feitas pela sonda Hera.\n\n#asteroide #esa #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl114-tempel-1-o-cometa-que-levou-um-tiro",
+      "tipo": "aula",
+      "dueAt": "2026-11-30T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/98e8f0a0-5e33-44c8-9677-073dd10758b5.mp4",
+      "titulo": "A NASA ACERTOU um cometa de propósito (e só achou a cratera 6 anos depois) ☄️",
+      "texto": "A NASA ACERTOU um cometa de propósito (e só achou a cratera 6 anos depois) ☄️\n\nFonte: NASA/JPL\n\nEm 04/07/2005, a missão Deep Impact, da NASA, soltou um bloco de metal de 372 kg contra o cometa Tempel 1 (cerca de 7,6 × 4,9 km).\n\n#cometa #nasa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-muralha-da-china-nao-se-ve-do-espaco",
+      "tipo": "viral",
+      "dueAt": "2026-11-30T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/7fc560db-440b-4893-95d3-67ba0ca9377e.mp4",
+      "titulo": "A Muralha da China NÃO dá pra ver do espaço (mas o Brasil à noite dá) 🌎",
+      "texto": "A Muralha da China NÃO dá pra ver do espaço (mas o Brasil à noite dá) 🌎\n\nFonte: NASA\n\nA Muralha da China tem uns 6 metros de largura e a cor do terreno em volta.\n\n#muralhadachina #espaco #curiosidades #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-buraco-negro-de-360-milhoes-de-sois-no-universo-bebe",
+      "tipo": "news",
+      "dueAt": "2026-12-01T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/6dc39f70-bbdf-42a2-8883-1ba5723e4c6d.mp4",
+      "titulo": "Um buraco negro de 360 MILHÕES de sóis já existia quando o universo era um bebê 🕳️",
+      "texto": "Um buraco negro de 360 MILHÕES de sóis já existia quando o universo era um bebê 🕳️\n\nFonte: ESA\n\nO telescópio espacial Euclid, da ESA, achou o quasar mais distante já visto: J1504+6252, apelidado de Dún Aonghasa (um forte de pedra na Irlanda).\n\n#buraconegro #quasar #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl115-wild-2-a-poeira-de-cometa-presa-em-espuma",
+      "tipo": "aula",
+      "dueAt": "2026-12-01T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/3a1d0034-7bbc-47e5-8765-01d6f61ed3dd.mp4",
+      "titulo": "A NASA pegou poeira de cometa com uma ESPUMA quase feita de ar (e trouxe pra Terra) ☄️",
+      "texto": "A NASA pegou poeira de cometa com uma ESPUMA quase feita de ar (e trouxe pra Terra) ☄️\n\nFonte: NASA/JPL\n\nEm 02/01/2004, a sonda Stardust, da NASA, passou a 236 km do cometa 81P/Wild 2 (uns 5 km de diâmetro) e abriu um coletor cheio de aerogel, um material com mais de 99% de ar.\n\n#cometa #nasa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-dia-mais-longo-porto-alegre-x-manaus",
+      "tipo": "viral",
+      "dueAt": "2026-12-01T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/3ae3b75f-0f1e-4f9a-b583-5db3e7336e75.mp4",
+      "titulo": "O dia mais LONGO do ano vem aí, e no Sul ele tem quase 2 HORAS a mais que em Manaus ☀️",
+      "texto": "O dia mais LONGO do ano vem aí, e no Sul ele tem quase 2 HORAS a mais que em Manaus ☀️\n\nFonte: Cálculo\n\nO solstício de dezembro cai na segunda, 21/12/2026, às 17h50 (Brasília).\n\n#solsticio #verao #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-estrela-sobreviveu-a-propria-explosao",
+      "tipo": "news",
+      "dueAt": "2026-12-02T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/911ae51a-e101-46f0-bcbe-87928ef40134.mp4",
+      "titulo": "Uma estrela EXPLODIU e sobreviveu à própria explosão (numa galáxia do céu do sul) 💥",
+      "texto": "Uma estrela EXPLODIU e sobreviveu à própria explosão (numa galáxia do céu do sul) 💥\n\nFonte: Zimmerman et al., Nature Astronomy\n\nA supernova SN 2024vjm, na galáxia NGC 6744 (constelação do Pavão, no céu do sul), a mais de 30 milhões de anos-luz, foi uma das mais fracas já vistas.\n\n#supernova #estrelas #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl116-philae-a-sonda-que-quicou-num-cometa",
+      "tipo": "aula",
+      "dueAt": "2026-12-02T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/42cd0ee6-a443-4408-8cd9-aad43cce84d2.mp4",
+      "titulo": "Uma sonda pousou num cometa e QUICOU duas vezes (e só foi achada 2 anos depois) ☄️",
+      "texto": "Uma sonda pousou num cometa e QUICOU duas vezes (e só foi achada 2 anos depois) ☄️\n\nFonte: ESA\n\nEm 12/11/2014, o módulo Philae, da missão Rosetta da ESA, desceu no cometa 67P/Churyumov-Gerasimenko.\n\n#cometa #esa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-ponto-fraco-do-escudo-da-terra-fica-no-brasil",
+      "tipo": "viral",
+      "dueAt": "2026-12-02T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/57e68b49-9615-4883-b583-08aabd627f0a.mp4",
+      "titulo": "O escudo magnético da Terra é MAIS FRACO bem em cima do Brasil (e satélite dá pane aqui)",
+      "texto": "O escudo magnético da Terra é MAIS FRACO bem em cima do Brasil (e satélite dá pane aqui) 🧲\n\nFonte: ESA\n\nA Anomalia do Atlântico Sul é a região onde o campo magnético da Terra é mais fraco, entre a América do Sul e a África, com o centro sobre o Brasil e o Atlântico.\n\n#ciencia #brasil #espaco #astronomia #neuralupdate"
+    },
+    {
+      "slug": "nw-buraco-de-ozonio-maior-que-tres-brasis",
+      "tipo": "news",
+      "dueAt": "2026-12-03T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/fe6bd69b-043c-40e2-b89a-8488feed199f.mp4",
+      "titulo": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍",
+      "texto": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍\n\nFonte: ESA\n\nSegundo a ESA (26/11/2026), o buraco na camada de ozônio sobre a Antártida em 2026 foi um dos maiores em 48 anos: em 20/09 chegou a 27,3 milhões de km², cerca de 31% acima da média dos últimos 20 anos e mais de 3 vezes a área do Brasil (8,5 milhões de km²).\n\n#ozonio #ciencia #meioambiente #astronomia #neuralupdate"
+    },
+    {
+      "slug": "pl117-huygens-o-pouso-mais-distante-da-terra",
+      "tipo": "aula",
+      "dueAt": "2026-12-03T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/064c1c2f-2c82-47c1-8560-b6964b8174d5.mp4",
+      "titulo": "Esse é o CHÃO de uma lua de Saturno (o pouso mais distante já feito) 🪐",
+      "texto": "Esse é o CHÃO de uma lua de Saturno (o pouso mais distante já feito) 🪐\n\nFonte: ESA/NASA\n\nEm 14/01/2005, a sonda europeia Huygens, levada pela Cassini, desceu de paraquedas na atmosfera de Titã, a maior lua de Saturno, por cerca de 2 horas e 27 minutos.\n\n#saturno #esa #aula #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "viral-sabado-de-madrugada-lua-fininha-do-lado-de-venus",
+      "tipo": "viral",
+      "dueAt": "2026-12-03T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2eede8c7-c7cd-45b5-b128-9ac1cd23e492.mp4",
+      "titulo": "Sábado de MADRUGADA a Lua fininha fica do lado de VÊNUS (olha pro leste) 🌙✨",
+      "texto": "Sábado de MADRUGADA a Lua fininha fica do lado de VÊNUS (olha pro leste) 🌙✨\n\nFonte: Posições calculadas\n\nNa madrugada de sábado, 05/12/2026, a Lua minguante bem fina (13% iluminada) fica a uns 6° de Vênus, o astro mais brilhante do céu depois da Lua.\n\n#venus #lua #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-parker-passou-raspando-no-sol-pela-30a-vez",
+      "tipo": "news",
+      "dueAt": "2026-12-04T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/2258bca2-9ea6-40af-b7b6-cdca357f2c19.mp4",
+      "titulo": "Uma nave da NASA passou RASPANDO no Sol pela 30ª vez (a 692 mil km/h) ☀️",
+      "texto": "Uma nave da NASA passou RASPANDO no Sol pela 30ª vez (a 692 mil km/h) ☀️\n\nFonte: EarthSky\n\nA sonda Parker Solar Probe, da NASA, fez a 30ª passagem mais perto do Sol por volta das 22h de 01/12/2026 (horário de Brasília), mergulhando na coroa solar a cerca de 6,1 milhões de km da superfície e a uns 692 mil km/h (430 mil mph), a maior velocidade já alcançada por um objeto feito pelo ser humano.\n\n#sol #nasa #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl118-galileo-a-sonda-que-mergulhou-em-jupiter",
+      "tipo": "aula",
+      "dueAt": "2026-12-04T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/44b7f2a0-9131-4b2d-98bb-1bedc492f986.mp4",
+      "titulo": "🔭 A sonda que MERGULHOU em Júpiter (e sumiu sem tocar em nada) 🪐",
+      "texto": "🔭 A sonda que MERGULHOU em Júpiter (e sumiu sem tocar em nada) 🪐\n\nEm 07/12/1995, a sonda de entrada da missão Galileo, da NASA, mergulhou na atmosfera de Júpiter a uns 170 mil km/h (47 km/s). O escudo de calor enfrentou temperaturas de até cerca de 15.\n\n#jupiter #nasa #aula #ciencia #espaco"
+    },
+    {
+      "slug": "viral-a-estrela-mais-perto-mostra-2022",
+      "tipo": "viral",
+      "dueAt": "2026-12-04T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/25dfcdc0-7db2-47bc-a900-349d87986eb6.mp4",
+      "titulo": "A estrela mais PERTO do céu do Brasil está mostrando 2022 (não é ao vivo) ✨",
+      "texto": "A estrela mais PERTO do céu do Brasil está mostrando 2022 (não é ao vivo) ✨\n\nFonte: NASA\n\nAlfa Centauri é a estrela mais próxima do Sol que dá pra ver a olho nu, a cerca de 4,37 anos-luz.\n\n#estrelas #astronomia #universo #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-mira-a-estrela-maravilhosa-soltou-um-laco-gigante",
+      "tipo": "news",
+      "dueAt": "2026-12-05T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/7af391c7-8452-453c-b7c8-e18c24750c77.mp4",
+      "titulo": "Uma estrela soltou um laço de gás GIGANTE (chega até onde fica Saturno) 💫",
+      "texto": "Uma estrela soltou um laço de gás GIGANTE (chega até onde fica Saturno) 💫\n\nFonte: Sci.News\n\nMira, a estrela \"maravilhosa\" da constelação da Baleia, a cerca de 330 anos-luz, soltou uma erupção recorde: um laço de gás que se estende até a distância de Saturno ao Sol, e a estrela mudou muito em menos de dez anos (estudo publicado na Astronomy & Astrophysics, noticiado em 24/11/2026).\n\n#estrelas #astronomia #universo #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl119-opportunity-o-robo-que-era-pra-durar-90-dias",
+      "tipo": "aula",
+      "dueAt": "2026-12-05T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/b3fe2f58-ea3c-4e5f-ac9d-60cfede4302d.mp4",
+      "titulo": "🔭 O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖",
+      "texto": "🔭 O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖\n\nO robô Opportunity, da NASA, pousou em Marte em 25/01/2004 (horário universal) projetado para durar 90 sols, os dias marcianos, cerca de três meses. Rajadas de vento limparam a poeira dos painéis solares várias vezes e ele seguiu trabalhando por mais de 14 anos, rodando 45,16 km, recorde que só foi superado pelo Perseverance em outubro de 2026.\n\n#marte #nasa #aula #ciencia #espaco"
+    },
+    {
+      "slug": "viral-o-sol-nasce-mais-de-1-hora-antes-em-recife",
+      "tipo": "viral",
+      "dueAt": "2026-12-05T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/0d02d711-4a3d-4374-a3ed-315d2175c3b9.mp4",
+      "titulo": "O Sol nasce mais de 1 HORA antes em Recife do que em Macapá (mesmo relógio) ☀️🇧🇷",
+      "texto": "O Sol nasce mais de 1 HORA antes em Recife do que em Macapá (mesmo relógio) ☀️🇧🇷\n\nFonte: nascer e pôr do Sol calculados com astronomy-engine para 05/\n\nHorários calculados (astronomy-engine) para sábado, 05/12/2026, no horário de Brasília: o Sol nasce às 4h53 em Recife e às 6h11 em Macapá, 1h18 depois, porque as duas cidades usam o mesmo fuso mas Recife fica bem mais a leste.\n\n#sol #brasil #curiosidades #astronomia #ciencia #neuralupdate"
+    },
+    {
+      "slug": "nw-geminideas-a-chuva-de-meteoros-mais-forte-do-ano-comecou",
+      "tipo": "news",
+      "dueAt": "2026-12-06T15:17:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a9dbb645-6e79-49ef-a5f5-e5e50bd1226e.mp4",
+      "titulo": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️",
+      "texto": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️\n\nFonte: NASA\n\nAs Geminídeas, uma das chuvas de meteoros mais fortes do ano, já estão ativas.\n\n#chuvademeteoros #astronomia #ceu #ciencia #neuralupdate"
+    },
+    {
+      "slug": "pl120-apollo-17-a-ultima-vez-que-alguem-pisou-na-lua",
+      "tipo": "aula",
+      "dueAt": "2026-12-06T20:07:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/4438735a-d326-4011-a16a-d6735da2c513.mp4",
+      "titulo": "🔭 A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕",
+      "texto": "🔭 A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕\n\nA Apollo 17 decolou em 07/12/1972 às 0h33 da Flórida (2h33 de Brasília), a primeira decolagem noturna de um voo tripulado americano. No caminho, a tripulação fotografou a Terra inteira iluminada, a imagem conhecida como \"Bola de Gude Azul\".\n\n#lua #nasa #aula #ciencia #espaco"
+    },
+    {
+      "slug": "viral-quantas-estrelas-da-pra-ver-da-sua-janela",
+      "tipo": "viral",
+      "dueAt": "2026-12-06T23:23:00.000Z",
+      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/45bfb0c7-72d3-434a-8bc3-9c21e70b9d00.mp4",
+      "titulo": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨",
+      "texto": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨\n\nFonte: EarthSky\n\nNum céu bem escuro e sem Lua, uma pessoa consegue ver por volta de 2.\n\n#estrelas #ceu #astronomia #ciencia #neuralupdate"
+    }
+  ]
 }
